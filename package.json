@@ -1,0 +1,12 @@
+{
+  "name": "xira",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "live-server ./ --port=5500"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
